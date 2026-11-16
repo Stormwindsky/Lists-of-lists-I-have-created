@@ -1,6 +1,6 @@
 # sb3-list
 
-### 100% made by me that is under license MIT-0 (code source only) & CC0 1.0 (for assets only):
+### 100% made by me that is under license MIT-0 / BSD-0 (code source only) & CC0 1.0 (for assets only):
 
 #### FOR PC ONLY & OTHER THING LIKE THAT:
 
@@ -10,6 +10,9 @@
 
 [Monster Ghost Legacy Retake
 ](https://github.com/Stormwindsky/Monster-Ghost-Legacy-Retake)
+
+[Lava - Legacy Retake
+](https://github.com/Stormwindsky/Lava-Legacy-Retake)
 
 #### COMPATIBLE WITH Scratch Everywhere for the 3DS:
 
