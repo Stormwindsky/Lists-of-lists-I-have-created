@@ -1,7 +1,7 @@
 # WARNING
 
 [THE LISTS HAVE BEEN MOVED HERE FOR NEXT UPDATE I REALLY RECOMMENDED TO GO HERE
-](https://www.stormwindsky.com/Public_Domain_Scripts_things/Made%20by%20me/Useful/Lists%20of%20Lists%20I%20Have%20Created.html)
+](https://www.stormwindsky.com/PublicDomain/HTML/Useful/Lists%20of%20Lists%20I%20Have%20Created.html)
 
 # ![This is a Dragon Snake made by me under CC0 1.0](https://raw.githubusercontent.com/Stormwindsky/ArtLibre/main/ArtLibre/ArtLibre/files/Znak%20the%20Dragon%20Snake.svg) Lists of lists I have created 📝 ![This is a Dragon Snake made by me under CC0 1.0](https://raw.githubusercontent.com/Stormwindsky/ArtLibre/main/ArtLibre/ArtLibre/files/Znak%20the%20Dragon%20Snake.svg)
 Please note that this list is licensed under MIT-0 & CC0 1.0 (for non codes thing), but that does not mean that all of my creations included in the lists are under the same license, except for the Templates & Kits.
