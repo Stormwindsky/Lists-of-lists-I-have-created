@@ -16,9 +16,9 @@ And in the case of Friday Night Funkin', the reason is that while the source cod
 
 ## Open Source
 
-### Linux Community
+### [Linux Community](https://gamejolt.com/c/LC-6vqt3d/welcome)
 
-### BSD Community
+### [BSD Community](https://gamejolt.com/c/BSDC-xnbazr/Welcome)
 
 # Video Games
 
@@ -26,22 +26,20 @@ And in the case of Friday Night Funkin', the reason is that while the source cod
 
 ### [Luanti / Minetest](https://gamejolt.com/c/minetest-linux-wbdgiz)
 
-### Polytoria (Roblox Like)
+### [Polytoria (Roblox Like)](https://gamejolt.com/c/FunnyNews-zfyauk/welcome)
 
 ## Neutral
 
-### Friday Night Funkin
+### [Friday Night Funkin](https://gamejolt.com/c/fnf)
 
 ## Non Open Source
 
-### Hytale
+### [Hytale](https://gamejolt.com/c/Hytale-jvzu3z)
 
-### Minecraft
+### [Minecraft](https://gamejolt.com/c/minecraft)
 
 # Other
 
 ## Neutral
 
-### Homebrew
-
-###
+### [Homebrew](https://gamejolt.com/c/homebrew-jsjz6g)
