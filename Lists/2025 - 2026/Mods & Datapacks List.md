@@ -22,6 +22,14 @@ https://github.com/Stormwindsky/npcs
 
 ### Minecraft (Java):
 
+#### Datapack
+
+###### 100% made by me:
+
+https://github.com/Stormwindsky/BetterFlatWorld
+
+#### Mod:
+
 ###### 100% made by me:
 
 https://github.com/Stormwindsky/Magic-Teleporter-Tools
