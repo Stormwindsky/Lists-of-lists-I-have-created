@@ -32,11 +32,19 @@ https://github.com/Stormwindsky/BetterFlatWorld
 
 ###### 100% made by me:
 
+#### Magic Teleporter Tools (only for forge 1.20.1):
+
 https://github.com/Stormwindsky/Magic-Teleporter-Tools
+
+#### Rotten Flesh Now Useful (only for forge 1.20.1):
 
 https://github.com/Stormwindsky/Rotten-Flesh-Now-Useful
 
+#### Monsters Everywhere (only for forge 1.20.1): 
+
 https://github.com/Stormwindsky/Monsters-Everywhere
+
+#### Poutine Mod (only for forge 1.20.1):
 
 https://github.com/Stormwindsky/Poutine-Mod
 
@@ -62,6 +70,10 @@ https://stormwindsky.github.io/GitMod/?u=Stormwindsky&d=DoggyTalents1.7.10-Plus
 #### SuperFlat World:
 
 https://stormwindsky.github.io/GitMod/?u=Stormwindsky&d=superflat-world
+
+#### Poutine Mod (Luanti port Version)
+
+https://github.com/Stormwindsky/poutine-mod-luanti-port
 
 
 #### Simple Run:
