@@ -36,8 +36,6 @@ https://freesound.org/people/carrigsound/sounds/32636/
 
 # Other's
 
-https://freesound.org/people/petenice/sounds/9508/
-
 # Not sure (maybe mixed with other sound in MC Version):
 
 https://freesound.org/people/trip2000/sounds/52284/
